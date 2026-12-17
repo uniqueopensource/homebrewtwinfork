@@ -1,0 +1,25 @@
+name: Test TwinFork formula
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  formula:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_NO_INSTALL_CLEANUP: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          ruby -c Formula/twinfork.rb
+          brew tap uniqueopensource/twinfork "$GITHUB_WORKSPACE"
+          brew install uniqueopensource/twinfork/twinfork
+          brew test uniqueopensource/twinfork/twinfork
+          test "$(twinfork --version)" = 'twinfork 0.1.0'
