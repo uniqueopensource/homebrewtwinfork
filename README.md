@@ -1,4 +1,16 @@
-# TwinFork for Homebrew
+<div align="center">
+
+<h1>TwinFork for Homebrew</h1>
+
+**Install TwinFork on macOS and Linux with Homebrew.**
+
+[Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/homebrewtwinfork/issues)
+
+[![Tests](https://github.com/uniqueopensource/homebrewtwinfork/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/homebrewtwinfork/actions/workflows/test.yml)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/homebrewtwinfork?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/homebrewtwinfork/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
+
+</div>
 
 Use the full Git URL when adding this tap. Its repository name is `homebrewtwinfork`.
 
